@@ -25,9 +25,9 @@
         <dubbo:parameter key="mapping-type" value="metadata"/>
     </dubbo:application>
 
-    <dubbo:config-center address="zookeeper://127.0.0.1:2181"/>
-    <dubbo:metadata-report address="zookeeper://127.0.0.1:2181"/>
-    <dubbo:registry id="registry1" address="zookeeper://127.0.0.1:2181"/>
+    <dubbo:config-center address="zookeeper://118.25.46.207:2181"/>
+    <dubbo:metadata-report address="zookeeper://118.25.46.207:2181"/>
+    <dubbo:registry id="registry1" address="zookeeper://118.25.46.207:2181"/>
 
 
 
